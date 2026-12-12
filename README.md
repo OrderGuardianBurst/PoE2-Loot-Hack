@@ -1,4 +1,4 @@
-# PoE2 Loot Hack
+# Path of Exile 2 Loot Hack
 
 Download: soon
 
@@ -14,7 +14,7 @@ Auto pickup for currency toggles with F4.
 
 ## Install
 
-Admin loader, PoE2, INSERT, set the tier floor.
+Admin loader, Path of Exile 2, INSERT, set the tier floor.
 
 ## Notes
 
